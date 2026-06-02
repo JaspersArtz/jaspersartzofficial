@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JaspersArtz Official</title>
+  <meta name="description" content="JaspersArtz — Designer and developer creating digital experiences at the intersection of art and technology.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+  <link rel="icon" href="Asset/favlogo.png" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- nav -->
+  <nav class="nav" id="nav">
+    <a href="#home" class="nav-logo">WELCOME</a>
+    <ul class="nav-links">
+      <li><a href="#home"     data-en="Home"     data-tr="Ana Sayfa">Home</a></li>
+      <li><a href="#about"    data-en="About"    data-tr="Hakkımda">About</a></li>
+      <li><a href="#projects" data-en="Projects" data-tr="Projeler">Projects</a></li>
+      <li><a href="#contact"  data-en="Contact"  data-tr="İletişim">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="lang-btn" id="langBtn" aria-label="Switch language">TR</button>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-menu-nav">
+      <li><a href="#home"     data-en="Home"     data-tr="Ana Sayfa">Home</a></li>
+      <li><a href="#about"    data-en="About"    data-tr="Hakkımda">About</a></li>
+      <li><a href="#projects" data-en="Projects" data-tr="Projeler">Projects</a></li>
+      <li><a href="#contact"  data-en="Contact"  data-tr="İletişim">Contact</a></li>
+    </ul>
+    <button class="lang-btn mobile-menu-lang" id="langBtnMobile">TR</button>
+  </div>
+
+  <main>
+
+    <!-- home: wrapper gives scroll space, inner hero is sticky -->
+    <section id="home" class="hero-wrapper">
+      <div class="hero">
+        <canvas id="heroCanvas"></canvas>
+
+        <div class="hero-content">
+          <!-- JS controls visibility via scroll progress -->
+          <span class="hero-eyebrow" data-en="Design &amp; Software" data-tr="Tasarım &amp; Yazılım">Design &amp; Software</span>
+          <h1 class="hero-title">JASPERSART</h1>
+          <p class="hero-sub"
+             data-en="I develop projects and undertake work in the fields of design and software."
+             data-tr="Tasarım ve yazılım alanlarında çalışmalar ve projeler geliştiriyorum."
+             data-html="false">
+            I develop projects and undertake work in the fields of design and software.
+          </p>
+          <a href="#projects" class="hero-cta" data-en="View Work" data-tr="Çalışmalarımı Gör">View Work <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+        <div class="hero-scroll" id="heroScroll">
+          <span data-en="Scroll" data-tr="Kaydır">Scroll</span>
+          <div class="hero-scroll-line"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- about -->
+    <section id="about" class="about">
+      <div class="section-meta">
+        <span class="section-label reveal" data-en="About" data-tr="Hakkımda">About</span>
+        <span class="section-num">02</span>
+      </div>
+
+      <div class="about-body">
+        <h2 class="about-heading reveal"
+            data-en="I create and develop creative&nbsp;<em>digital products.</em>"
+            data-tr="Yaratıcı dijital ürünler&nbsp;<em>tasarlıyor ve geliştiriyorum.</em>"
+            data-html="true">
+          I create and develop creative&nbsp;<em>digital products.</em>
+        </h2>
+
+        <div class="about-text">
+          <p class="reveal"
+             data-en="My name is JaspersArtz. I develop digital products in the fields of graphic design, software, and e-commerce. I create websites, desktop applications, digital designs, and various other projects."
+             data-tr="Ben JaspersArtz. Grafik tasarım, yazılım ve e-ticaret alanlarında dijital ürünler geliştiriyorum. Web siteleri, masaüstü programları, dijital tasarımlar ve çeşitli projeler geliştiriyorum.">
+            My name is JaspersArtz. I develop digital products in the fields of graphic design, software, and e-commerce. I create websites, desktop applications, digital designs, and various other projects.
+          </p>
+          <p class="reveal"
+             data-en="I create and offer products in both software and design on Etsy and other marketplace platforms."
+             data-tr="Etsy ve diğer pazar yeri platformlarında hem yazılım hem tasarım alanlarında ürünler üretip insanlara sunmaktayım.">
+            I create and offer products in both software and design on Etsy and other marketplace platforms.
+          </p>
+        </div>
+
+        <div class="about-skills">
+          <div class="skill reveal">
+            <span class="skill-label" data-en="Graphic Design" data-tr="Grafik Tasarım">Graphic Design</span>
+            <span class="skill-tags" data-en="Digital Products · Brand Design · Web Design · Motion Design" data-tr="Dijital Ürün · Marka Tasarımları · Web Tasarımı · Hareketli Tasarımlar">Digital Products · Brand Design · Web Design · Motion Design</span>
+          </div>
+          <div class="skill reveal">
+            <span class="skill-label" data-en="Development" data-tr="Geliştirme">Development</span>
+            <span class="skill-tags" data-en="Web · RPA · Desktop App" data-tr="Website · RPA · Masaüstü Uygulama">Web · RPA · Desktop App</span>
+          </div>
+          <div class="skill reveal">
+            <span class="skill-label" data-en="Tools" data-tr="Araçlar">Tools</span>
+            <span class="skill-tags" data-en="Adobe PS,AI,AE · Vs Code · Node.js · Python" data-tr="Adobe PS,AI,AE · Vs Code · Node.js · Python">Adobe PS,AI,AE · Vs Code · Node.js · Python</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- projects -->
+    <section id="projects" class="projects">
+      <div class="section-meta">
+        <span class="section-label reveal" data-en="Projects" data-tr="Projeler">Projects</span>
+        <span class="section-num">03</span>
+      </div>
+      <h2 class="projects-heading reveal" data-en="About My Work" data-tr="Çalışmalarım Hakkında">About My Work</h2>
+
+      <div class="projects-list">
+
+        <article class="project-item reveal">
+          <div class="project-item-visual pi-visual--01" aria-hidden="true">
+            <span></span><span></span>
+          </div>
+          <div class="project-item-info">
+            <span class="project-item-num">01</span>
+            <div class="project-item-text">
+              <h3 data-en="Modern Design Solutions" data-tr="Modern Tasarım Çözümleri">Modern Design Solutions</h3>
+              <p data-en="I identify the design approach that best suits your or your brand's needs and provide aesthetic, functional, and effective design solutions." data-tr="Sizin veya markanızın ihtiyaçlarına en uygun tasarım yaklaşımını belirleyerek estetik, işlevsel ve etkili tasarım çözümleri sunarım.">I identify the design approach that best suits your or your brand's needs and provide aesthetic, functional, and effective design solutions.</p>
+            </div>
+            <span class="project-item-tags" data-en="Brand Design · Design Solutions" data-tr="Marka Tasarımları · Tasarım Çözümleri">Brand Design · Design Solutions</span>
+          </div>
+        </article>
+
+        <article class="project-item reveal">
+          <div class="project-item-visual pi-visual--02" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="project-item-info">
+            <span class="project-item-num">02</span>
+            <div class="project-item-text">
+              <h3 data-en="Web Development" data-tr="Web Geliştirme">Web Development</h3>
+              <p data-en="I can develop dynamic and modern websites that support WebGL and Three.js, helping your brand or you project a more professional image. In addition, I develop Tebex website theme templates for your game servers." data-tr="WebGL ve Three.js'yi destekleyen dinamik ve modern web siteleri geliştirebilirim; bu sayede markanızın veya sizin daha profesyonel bir imaj sergilemenize yardımcı olabilirim. Ayrıca, oyun sunucularınız için Tebex web sitesi tema şablonları da geliştiriyorum.">I can develop dynamic and modern websites that support WebGL and Three.js, helping your brand or you project a more professional image. In addition, I develop Tebex website theme templates for your game servers.</p>
+            </div>
+            <span class="project-item-tags" data-en="Three.js · Node.js · WebGL · Tebex Templates" data-tr="Three.js · Node.js · WebGL · Tebex Şablonları">Three.js · Node.js · WebGL · Tebex Templates</span>
+          </div>
+        </article>
+
+        <article class="project-item reveal">
+          <div class="project-item-visual pi-visual--03" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="project-item-info">
+            <span class="project-item-num">03</span>
+            <div class="project-item-text">
+              <h3 data-en="Desktop App Development" data-tr="Masaüstü Uygulama Geliştirme">Desktop App Development</h3>
+              <p data-en="I can develop a variety of desktop applications and tools to streamline your business by creating RPA applications and AI-powered tools." data-tr="RPA uygulamaları ve yapay zeka destekli araçlar geliştirerek iş süreçlerinizi kolaylaştırmak için çeşitli masaüstü uygulamaları ve araçları tasarlayabilirim.">I can develop a variety of desktop applications and tools to streamline your business by creating RPA applications and AI-powered tools.</p>
+            </div>
+            <span class="project-item-tags" data-en="RPA · Python · AI" data-tr="RPA · Python · Yapay Zeka">RPA · Python · AI</span>
+          </div>
+        </article>
+
+        <article class="project-item reveal">
+          <div class="project-item-visual pi-visual--04" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="project-item-info">
+            <span class="project-item-num">04</span>
+            <div class="project-item-text">
+              <h3 data-en="Etsy - E-commerce" data-tr="Etsy - E-ticaret">Etsy - E-commerce</h3>
+              <p data-en="On the Etsy platform, I create and sell a variety of digital products for individuals, event organizers, and businesses." data-tr="Etsy platformunda bireyler, etkinlik organizatörleri ve işletmeler için çeşitli dijital ürünler oluşturup pazarlıyorum.">On the Etsy platform, I create and sell a variety of digital products for individuals, event organizers, and businesses.</p>
+            </div>
+            <span class="project-item-tags" data-en="Digital Products · Clipart · Vector Image" data-tr="Dijital Ürün · Clipart · Vektör Görsel">Digital Products · Clipart · Vector Image</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section id="contact" class="contact">
+      <div class="contact-inner">
+
+        <div class="contact-left">
+          <div class="section-meta">
+            <span class="section-label reveal" data-en="Contact" data-tr="İletişim">Contact</span>
+            <span class="section-num">04</span>
+          </div>
+          <h2 class="contact-heading reveal"
+              data-en="Let's work&nbsp;<em>together.</em>"
+              data-tr="Birlikte&nbsp;<em>çalışalım.</em>"
+              data-html="true">
+            Let's work&nbsp;<em>together.</em>
+          </h2>
+          <p class="contact-sub reveal"
+             data-en="You can ask me questions and get in touch with me."
+             data-tr="Bana soru sorabilir ve benimle iletişime geçebilirsiniz.">
+            You can ask me questions and get in touch with me.
+          </p>
+          <a href="mailto:jaspersartzofficial@gmail.com" class="contact-email reveal">jaspersartzofficial@gmail.com</a>
+        </div>
+
+        <!-- mailto form, no backend needed -->
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="f-name" data-en="Name" data-tr="İsminiz">Name</label>
+            <input id="f-name" type="text" name="name" required autocomplete="name" placeholder="—">
+          </div>
+          <div class="form-group">
+            <label for="f-email" data-en="Email" data-tr="E-postanız">Email</label>
+            <input id="f-email" type="email" name="email" required autocomplete="email" placeholder="—">
+          </div>
+          <div class="form-group">
+            <label for="f-msg" data-en="Message" data-tr="Mesajınız">Message</label>
+            <textarea id="f-msg" name="message" rows="5" required placeholder="—"></textarea>
+          </div>
+          <button type="submit" class="form-submit" data-en="Send Message" data-tr="Mesaj Gönder">Send Message</button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer class="footer">
+    <span data-en="© 2026 Developed by JaspersArtz" data-tr="© 2026 JaspersArtz tarafından geliştirildi">© 2026 Developed by JaspersArtz</span>
+    <span class="social-icons">
+       <a href="https://discord.gg/PHfqYWX3zm" target="_blank" rel="noopener noreferrer"><i class="bi bi-discord"></i></a> 
+
+       <a href="https://www.behance.net/jaspersartz" target="_blank" rel="noopener noreferrer"><i class="bi bi-behance"></i></a>
+       
+       <a href="https://github.com/JaspersArtz" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i></a> 
+
+       <a href="https://www.etsy.com/shop/CreagenArtStudio?ref=seller-platform-mcnav" target="_blank" rel="noopener noreferrer"><i class="bi bi-cart"></i></a> 
+
+      <a href="https://linktr.ee/jaspers.art" target="_blank" rel="noopener noreferrer"><i class="bi bi-tree-fill"></i></a>
+
+    </span>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
